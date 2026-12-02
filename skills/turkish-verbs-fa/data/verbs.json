@@ -1,0 +1,679 @@
+{
+  "meta": {
+    "name": "turkish-verbs-fa",
+    "version": "1.0.0",
+    "verbs": 129,
+    "levels": [
+      "A1",
+      "A2",
+      "B1"
+    ],
+    "note": "Hand-checked A1-B1 Turkish verbs with Persian glosses. Fields: inf=infinitive, fa=Persian gloss, level, base=infinitive of the conjugated part for etmek/vermek/etc. compounds (null = the verb itself), vowel_stem=stem before vowel-initial suffixes when it differs from the plain stem (git->gid, et->ed, tat->tad, güt->güd). All other forms follow the regular vowel-harmony rules in references/conjugation-tables.md."
+  },
+  "verbs": [
+    {
+      "inf": "gelmek",
+      "fa": "آمدن",
+      "level": "A1"
+    },
+    {
+      "inf": "gitmek",
+      "fa": "رفتن",
+      "level": "A1",
+      "vowel_stem": "gid"
+    },
+    {
+      "inf": "olmak",
+      "fa": "بودن، شدن",
+      "level": "A1"
+    },
+    {
+      "inf": "yapmak",
+      "fa": "کردن، ساختن",
+      "level": "A1"
+    },
+    {
+      "inf": "almak",
+      "fa": "گرفتن، خریدن",
+      "level": "A1"
+    },
+    {
+      "inf": "vermek",
+      "fa": "دادن",
+      "level": "A1"
+    },
+    {
+      "inf": "yemek",
+      "fa": "خوردن",
+      "level": "A1"
+    },
+    {
+      "inf": "içmek",
+      "fa": "نوشیدن",
+      "level": "A1"
+    },
+    {
+      "inf": "uyumak",
+      "fa": "خوابیدن",
+      "level": "A1"
+    },
+    {
+      "inf": "uyanmak",
+      "fa": "بیدار شدن",
+      "level": "A1"
+    },
+    {
+      "inf": "konuşmak",
+      "fa": "صحبت کردن",
+      "level": "A1"
+    },
+    {
+      "inf": "okumak",
+      "fa": "خواندن، درس خواندن",
+      "level": "A1"
+    },
+    {
+      "inf": "yazmak",
+      "fa": "نوشتن",
+      "level": "A1"
+    },
+    {
+      "inf": "dinlemek",
+      "fa": "گوش دادن",
+      "level": "A1"
+    },
+    {
+      "inf": "izlemek",
+      "fa": "تماشا کردن",
+      "level": "A1"
+    },
+    {
+      "inf": "sevmek",
+      "fa": "دوست داشتن",
+      "level": "A1"
+    },
+    {
+      "inf": "istemek",
+      "fa": "خواستن",
+      "level": "A1"
+    },
+    {
+      "inf": "bilmek",
+      "fa": "دانستن",
+      "level": "A1"
+    },
+    {
+      "inf": "anlamak",
+      "fa": "فهمیدن",
+      "level": "A1"
+    },
+    {
+      "inf": "çalışmak",
+      "fa": "کار کردن، درس خواندن",
+      "level": "A1"
+    },
+    {
+      "inf": "yaşamak",
+      "fa": "زندگی کردن",
+      "level": "A1"
+    },
+    {
+      "inf": "başlamak",
+      "fa": "شروع کردن",
+      "level": "A1"
+    },
+    {
+      "inf": "bitmek",
+      "fa": "تمام شدن",
+      "level": "A1"
+    },
+    {
+      "inf": "oturmak",
+      "fa": "نشستن، ساکن بودن",
+      "level": "A1"
+    },
+    {
+      "inf": "kalkmak",
+      "fa": "بلند شدن",
+      "level": "A1"
+    },
+    {
+      "inf": "görmek",
+      "fa": "دیدن",
+      "level": "A1"
+    },
+    {
+      "inf": "duymak",
+      "fa": "شنیدن",
+      "level": "A1"
+    },
+    {
+      "inf": "demek",
+      "fa": "گفتن (نقل قول)",
+      "level": "A1"
+    },
+    {
+      "inf": "söylemek",
+      "fa": "گفتن",
+      "level": "A1"
+    },
+    {
+      "inf": "sormak",
+      "fa": "پرسیدن",
+      "level": "A1"
+    },
+    {
+      "inf": "beklemek",
+      "fa": "منتظر ماندن",
+      "level": "A1"
+    },
+    {
+      "inf": "bulmak",
+      "fa": "پیدا کردن",
+      "level": "A1"
+    },
+    {
+      "inf": "aramak",
+      "fa": "جستجو کردن، زنگ زدن",
+      "level": "A1"
+    },
+    {
+      "inf": "açmak",
+      "fa": "باز کردن",
+      "level": "A1"
+    },
+    {
+      "inf": "kapatmak",
+      "fa": "بستن",
+      "level": "A1"
+    },
+    {
+      "inf": "girmek",
+      "fa": "وارد شدن",
+      "level": "A1"
+    },
+    {
+      "inf": "çıkmak",
+      "fa": "بیرون رفتن",
+      "level": "A1"
+    },
+    {
+      "inf": "koşmak",
+      "fa": "دویدن",
+      "level": "A1"
+    },
+    {
+      "inf": "yürümek",
+      "fa": "راه رفتن",
+      "level": "A1"
+    },
+    {
+      "inf": "yüzmek",
+      "fa": "شنا کردن",
+      "level": "A1"
+    },
+    {
+      "inf": "oynamak",
+      "fa": "بازی کردن",
+      "level": "A1"
+    },
+    {
+      "inf": "gülmek",
+      "fa": "خندیدن",
+      "level": "A1"
+    },
+    {
+      "inf": "ağlamak",
+      "fa": "گریه کردن",
+      "level": "A1"
+    },
+    {
+      "inf": "düşünmek",
+      "fa": "فکر کردن",
+      "level": "A1"
+    },
+    {
+      "inf": "öğrenmek",
+      "fa": "یاد گرفتن",
+      "level": "A1"
+    },
+    {
+      "inf": "öğretmek",
+      "fa": "یاد دادن",
+      "level": "A1"
+    },
+    {
+      "inf": "temizlemek",
+      "fa": "تمیز کردن",
+      "level": "A1"
+    },
+    {
+      "inf": "yıkamak",
+      "fa": "شستن",
+      "level": "A1"
+    },
+    {
+      "inf": "pişirmek",
+      "fa": "پختن",
+      "level": "A1"
+    },
+    {
+      "inf": "dönmek",
+      "fa": "برگشتن",
+      "level": "A1"
+    },
+    {
+      "inf": "kalmak",
+      "fa": "ماندن",
+      "level": "A1"
+    },
+    {
+      "inf": "durmak",
+      "fa": "ایستادن، توقف کردن",
+      "level": "A1"
+    },
+    {
+      "inf": "kullanmak",
+      "fa": "استفاده کردن",
+      "level": "A1"
+    },
+    {
+      "inf": "ödemek",
+      "fa": "پرداخت کردن",
+      "level": "A1"
+    },
+    {
+      "inf": "satmak",
+      "fa": "فروختن",
+      "level": "A1"
+    },
+    {
+      "inf": "denemek",
+      "fa": "امتحان کردن، تلاش کردن",
+      "level": "A1"
+    },
+    {
+      "inf": "beğenmek",
+      "fa": "پسندیدن",
+      "level": "A1"
+    },
+    {
+      "inf": "yardım etmek",
+      "fa": "کمک کردن",
+      "level": "A1",
+      "base": "etmek"
+    },
+    {
+      "inf": "cevap vermek",
+      "fa": "جواب دادن",
+      "level": "A1",
+      "base": "vermek"
+    },
+    {
+      "inf": "fotoğraf çekmek",
+      "fa": "عکس گرفتن",
+      "level": "A1",
+      "base": "çekmek"
+    },
+    {
+      "inf": "tatil yapmak",
+      "fa": "تعطیلات گذراندن",
+      "level": "A1",
+      "base": "yapmak"
+    },
+    {
+      "inf": "anlatmak",
+      "fa": "توضیح دادن، تعریف کردن",
+      "level": "A2"
+    },
+    {
+      "inf": "hatırlamak",
+      "fa": "به خاطر آوردن",
+      "level": "A2"
+    },
+    {
+      "inf": "unutmak",
+      "fa": "فراموش کردن",
+      "level": "A2"
+    },
+    {
+      "inf": "karar vermek",
+      "fa": "تصمیم گرفتن",
+      "level": "A2",
+      "base": "vermek"
+    },
+    {
+      "inf": "devam etmek",
+      "fa": "ادامه دادن",
+      "level": "A2",
+      "base": "etmek"
+    },
+    {
+      "inf": "kazanmak",
+      "fa": "بردن، به دست آوردن",
+      "level": "A2"
+    },
+    {
+      "inf": "kaybetmek",
+      "fa": "باختن، گم کردن",
+      "level": "A2",
+      "base": "etmek"
+    },
+    {
+      "inf": "inanmak",
+      "fa": "باور کردن",
+      "level": "A2"
+    },
+    {
+      "inf": "güvenmek",
+      "fa": "اعتماد کردن",
+      "level": "A2"
+    },
+    {
+      "inf": "korkmak",
+      "fa": "ترسیدن",
+      "level": "A2"
+    },
+    {
+      "inf": "sevinmek",
+      "fa": "خوشحال شدن",
+      "level": "A2"
+    },
+    {
+      "inf": "üzülmek",
+      "fa": "ناراحت شدن",
+      "level": "A2"
+    },
+    {
+      "inf": "kızmak",
+      "fa": "عصبانی شدن",
+      "level": "A2"
+    },
+    {
+      "inf": "gülümsemek",
+      "fa": "لبخند زدن",
+      "level": "A2"
+    },
+    {
+      "inf": "bağırmak",
+      "fa": "فریاد زدن",
+      "level": "A2"
+    },
+    {
+      "inf": "fısıldamak",
+      "fa": "نجوا کردن",
+      "level": "A2"
+    },
+    {
+      "inf": "şarkı söylemek",
+      "fa": "آواز خواندن",
+      "level": "A2",
+      "base": "söylemek"
+    },
+    {
+      "inf": "dans etmek",
+      "fa": "رقصیدن",
+      "level": "A2",
+      "base": "etmek"
+    },
+    {
+      "inf": "seyahat etmek",
+      "fa": "سفر کردن",
+      "level": "A2",
+      "base": "etmek"
+    },
+    {
+      "inf": "evlenmek",
+      "fa": "ازدواج کردن",
+      "level": "A2"
+    },
+    {
+      "inf": "tanışmak",
+      "fa": "آشنا شدن",
+      "level": "A2"
+    },
+    {
+      "inf": "görüşmek",
+      "fa": "ملاقات کردن، دیدار کردن",
+      "level": "A2"
+    },
+    {
+      "inf": "buluşmak",
+      "fa": "قرار گذاشتن، ملاقات کردن",
+      "level": "A2"
+    },
+    {
+      "inf": "taşımak",
+      "fa": "حمل کردن",
+      "level": "A2"
+    },
+    {
+      "inf": "getirmek",
+      "fa": "آوردن",
+      "level": "A2"
+    },
+    {
+      "inf": "götürmek",
+      "fa": "بردن",
+      "level": "A2"
+    },
+    {
+      "inf": "bırakmak",
+      "fa": "رها کردن، گذاشتن",
+      "level": "A2"
+    },
+    {
+      "inf": "koymak",
+      "fa": "گذاشتن",
+      "level": "A2"
+    },
+    {
+      "inf": "nefret etmek",
+      "fa": "متنفر بودن",
+      "level": "A2",
+      "base": "etmek"
+    },
+    {
+      "inf": "kabul etmek",
+      "fa": "قبول کردن",
+      "level": "A2",
+      "base": "etmek"
+    },
+    {
+      "inf": "seçmek",
+      "fa": "انتخاب کردن",
+      "level": "A2"
+    },
+    {
+      "inf": "önermek",
+      "fa": "پیشنهاد دادن",
+      "level": "A2"
+    },
+    {
+      "inf": "tartışmak",
+      "fa": "بحث کردن",
+      "level": "A2"
+    },
+    {
+      "inf": "açıklamak",
+      "fa": "توضیح دادن",
+      "level": "A2"
+    },
+    {
+      "inf": "hazırlamak",
+      "fa": "آماده کردن",
+      "level": "A2"
+    },
+    {
+      "inf": "katılmak",
+      "fa": "شرکت کردن",
+      "level": "A2"
+    },
+    {
+      "inf": "başvurmak",
+      "fa": "درخواست دادن",
+      "level": "A2"
+    },
+    {
+      "inf": "kiralamak",
+      "fa": "اجاره کردن",
+      "level": "A2"
+    },
+    {
+      "inf": "ölmek",
+      "fa": "مردن",
+      "level": "A2"
+    },
+    {
+      "inf": "geçmek",
+      "fa": "گذشتن، عبور کردن",
+      "level": "A2"
+    },
+    {
+      "inf": "çekmek",
+      "fa": "کشیدن",
+      "level": "A2"
+    },
+    {
+      "inf": "başarmak",
+      "fa": "موفق شدن",
+      "level": "B1"
+    },
+    {
+      "inf": "gelişmek",
+      "fa": "پیشرفت کردن",
+      "level": "B1"
+    },
+    {
+      "inf": "değiştirmek",
+      "fa": "تغییر دادن",
+      "level": "B1"
+    },
+    {
+      "inf": "karşılaştırmak",
+      "fa": "مقایسه کردن",
+      "level": "B1"
+    },
+    {
+      "inf": "araştırmak",
+      "fa": "تحقیق کردن",
+      "level": "B1"
+    },
+    {
+      "inf": "düzenlemek",
+      "fa": "مرتب کردن، تنظیم کردن",
+      "level": "B1"
+    },
+    {
+      "inf": "imzalamak",
+      "fa": "امضا کردن",
+      "level": "B1"
+    },
+    {
+      "inf": "taşınmak",
+      "fa": "اسباب‌کشی کردن",
+      "level": "B1"
+    },
+    {
+      "inf": "reddetmek",
+      "fa": "رد کردن",
+      "level": "B1",
+      "base": "etmek"
+    },
+    {
+      "inf": "sabretmek",
+      "fa": "صبر کردن",
+      "level": "B1",
+      "base": "etmek"
+    },
+    {
+      "inf": "tatmak",
+      "fa": "چشیدن",
+      "level": "B1",
+      "vowel_stem": "tad"
+    },
+    {
+      "inf": "gütmek",
+      "fa": "چراندن",
+      "level": "B1",
+      "vowel_stem": "güd"
+    },
+    {
+      "inf": "anlaşmak",
+      "fa": "توافق کردن",
+      "level": "B1"
+    },
+    {
+      "inf": "vazgeçmek",
+      "fa": "منصرف شدن",
+      "level": "B1",
+      "base": "geçmek"
+    },
+    {
+      "inf": "dayanmak",
+      "fa": "تحمل کردن",
+      "level": "B1"
+    },
+    {
+      "inf": "kaçırmak",
+      "fa": "از دست دادن، ربودن",
+      "level": "B1"
+    },
+    {
+      "inf": "yakalamak",
+      "fa": "گرفتن، دستگیر کردن",
+      "level": "B1"
+    },
+    {
+      "inf": "saklamak",
+      "fa": "پنهان کردن",
+      "level": "B1"
+    },
+    {
+      "inf": "kurtarmak",
+      "fa": "نجات دادن",
+      "level": "B1"
+    },
+    {
+      "inf": "korumak",
+      "fa": "محافظت کردن",
+      "level": "B1"
+    },
+    {
+      "inf": "zorlamak",
+      "fa": "مجبور کردن",
+      "level": "B1"
+    },
+    {
+      "inf": "şaşırmak",
+      "fa": "متعجب شدن",
+      "level": "B1"
+    },
+    {
+      "inf": "sanmak",
+      "fa": "فکر کردن، تصور کردن",
+      "level": "B1"
+    },
+    {
+      "inf": "varmak",
+      "fa": "رسیدن",
+      "level": "B1"
+    },
+    {
+      "inf": "vurmak",
+      "fa": "زدن، ضربه زدن",
+      "level": "B1"
+    },
+    {
+      "inf": "ulaşmak",
+      "fa": "رسیدن",
+      "level": "B1"
+    },
+    {
+      "inf": "etmek",
+      "fa": "کردن (فعل کمکی)",
+      "level": "A1",
+      "vowel_stem": "ed"
+    }
+  ]
+}
