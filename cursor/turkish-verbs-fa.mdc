@@ -1,0 +1,78 @@
+---
+description: Turkish verb conjugation for Persian speakers — use the bundled engine, never guess a form
+globs:
+  - "**/*.py"
+  - "**/*.md"
+  - "**/*.ts"
+  - "**/*.tsx"
+  - "**/*.js"
+  - "**/*.jsx"
+alwaysApply: true
+---
+
+# Turkish verb conjugation for Persian speakers
+
+Persian has no verb conjugation like Turkish's: every Turkish verb
+changes its form by person and tense, vowels harmonize with the stem,
+thirteen common verbs break the aorist rule, four stems mutate before
+vowel-initial suffixes, and `demek`/`yemek` narrow their stem vowel
+(`diyecek`, `yiyecek`). When writing or correcting Turkish for
+Persian-speaking learners, **never guess a verb form** — use the
+bundled deterministic engine, or this skill's tables.
+
+## Rules
+
+1. **Look it up, don't guess.** Run the engine in
+   `skills/turkish-verbs-fa/scripts/turkish_verbs.py` (stdlib only,
+   no downloads):
+
+   ```bash
+   python3 scripts/turkish_verbs.py conjugate <verb> [--tense T] [--json]
+   python3 scripts/turkish_verbs.py rules <verb>     # Persian explanation
+   python3 scripts/turkish_verbs.py check "<sentence>"
+   ```
+
+   It prints the full paradigm (şimdiki -yor, geniş aorist, geçmiş
+   -di, -miş, gelecek -ecek, emir) in positive and negative, with the
+   Persian gloss. If the verb is not in the curated A1–B1 list
+   (`data/verbs.json`, 129 verbs), say so — do not invent a form.
+
+2. **Vowel harmony.** 2-way (e/a) for `-me`/`-ma`, `-ecek`/`-acak`,
+   `-lar`/`-ler`, aorist `-ar`/`-er`; 4-way (ı/i/u/ü) for `-yor`'s
+   vowel, `-di`, `-miş`, person suffixes. The vowel always
+   harmonizes with the last vowel of the stem.
+
+3. **The 13 aorist exceptions.** *almak, bilmek, bulmak, gelmek,
+   görmek, kalmak, olmak, ölmek, sanmak, varmak, vermek, vurmak,
+   durmak* take `-Ir`, not `-Ar`: *gelir, alır, bilir*. Every other
+   one-syllable consonant stem takes `-Ar` (*yazar, koşar*);
+   two-syllable stems take `-Ir` (*konuşur*); vowel-final stems
+   take only `-r` (*okur, der, yer*).
+
+4. **Stem mutations — before vowel-initial suffixes only.**
+   *git- → gid-* (*gidiyor, gidecek*), *et- → ed-* (*ediyor*),
+   *tat- → tad-*, *güt- → güd-*. Before `-di` (consonant-initial)
+   the plain stem stays: *gitti, etti* — and after a voiceless
+   consonant the suffix is `-ti` (*gitti, konuştu*).
+
+5. **The de-/ye- narrowing.** *demek* and *yemek* narrow `e → i`
+   before vowel-initial suffixes: *diyecek, yiyecek, diyor, yiyor*.
+   In the imperative plural `yemek` narrows (*yiyin, yiyiniz*)
+   but `demek` keeps `e` (*deyin, deyiniz*). Negatives never
+   narrow (*demeyecek, yemeyecek*).
+
+6. **Compounds conjugate the base only.** *yardım etmek →
+   yardım ediyorum*, *kaybetmek → kaybeder* (prefix `kayb-`).
+
+7. **Be conservative.** The checker only flags what it can decide
+   (wrong person, wrong aorist exception, unmutated stem, -di/-ti
+   confusion, missed narrowing). No finding is not proof of
+   correctness — say so. The imperative has no 1st-person forms;
+   never invent one.
+
+## References
+
+- `skills/turkish-verbs-fa/references/conjugation-tables.md` — full
+  endings tables.
+- `skills/turkish-verbs-fa/references/tense-guide.md` — when each
+  tense is used, and the common traps.
